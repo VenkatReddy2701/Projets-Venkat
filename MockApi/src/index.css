@@ -1,0 +1,51 @@
+*{
+  padding: 0;margin: 0;box-sizing: border-box;
+}
+.footer{
+  overflow: hidden;
+}
+.company-img{
+  width: 150px;
+  height: 100px;
+
+}
+.findjob-img{
+  width: 70px;
+  height: 60px;
+}
+.card-viewmore {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 12px;
+}
+.card-viewmore:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background-color: #f9f9f9;
+}
+.ab-card1{
+  gap: 5px;
+  background-image: linear-gradient( 105.9deg,  rgba(0,122,184,1) 24.4%, rgba(46,0,184,0.88) 80.5% );
+}
+.ab-card2{
+  background-image: linear-gradient( 177.9deg,  rgba(58,62,88,1) 3.6%, rgba(119,127,148,1) 105.8% );
+}
+.ab-card3{
+  background-image: linear-gradient(to top, #00c6fb 0%, #005bea 100%);
+}
+.ab-card4{
+  background-image: linear-gradient(to top, #00c6fb 0%, #005bea 100%);
+}
+.about{
+  overflow: hidden;
+  background-image: linear-gradient(to top, #feada6 0%, #f5efef 100%);
+}
+.findjob{
+  background-image: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%);
+}
+.contact{
+  background-image: linear-gradient(120deg, #a6c0fe 0%, #f68084 100%);
+}
+.details{
+  background-image: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%);
+}

@@ -1,0 +1,172 @@
+{
+    "jobcardData": [
+      {
+        "id": "1",
+        "title": "Frontend Developer",
+        "company": "TechNova",
+        "location": "Bangalore, Karnataka",
+        "type": "Full-Time",
+        "salary": "₹7,00,000 - ₹9,00,000",
+        "employmentType": "Permanent",
+        "cgiRating": 4.5,
+        "imgurl": "/src/assets/pic1.jpg",
+        "description": "Develop and maintain scalable, high-performance web interfaces using React.js, Redux, and REST APIs. Collaborate with product managers and UI/UX designers to deliver engaging user experiences. Optimize applications for speed and responsiveness, and ensure adherence to accessibility and SEO standards. Strong knowledge of HTML5, CSS3, JavaScript ES6+, and version control (Git) is essential.",
+        "Days": "1day ago"
+      },
+      {
+        "id": "2",
+        "title": "Data Analyst",
+        "company": "Accenture",
+        "location": "Hyderabad, Telangana",
+        "type": "Contract",
+        "salary": "₹1,800/hr",
+        "employmentType": "Temporary",
+        "cgiRating": 4.2,
+        "imgurl": "/src/assets/img4.webp",
+        "description": "Interpret complex datasets to identify trends, patterns, and actionable insights that support business decisions. Work with SQL, Excel, Python, and data visualization tools like Power BI and Tableau. Collaborate with stakeholders to define KPIs and automate reporting. Experience in A/B testing, statistical modeling, and predictive analytics is a plus.",
+        "Days": "Few hours ago"
+      },
+      {
+        "id": "3",
+        "title": "UX/UI Designer",
+        "company": "Wipro",
+        "location": "Pune, Maharashtra",
+        "type": "Full-Time",
+        "salary": "₹9,00,000 - ₹11,00,000",
+        "employmentType": "Permanent",
+        "cgiRating": 4.7,
+        "imgurl": "/src/assets/img7.jpeg",
+        "description": "Design and refine user experiences across mobile and web platforms by creating wireframes, prototypes, and high-fidelity designs. Conduct usability testing and user interviews to inform design decisions. Proficiency in design systems, motion design, accessibility best practices, and tools like Figma, Adobe XD, and InVision is required.",
+        "Days": "3 hours ago"
+      },
+      {
+        "id": "4",
+        "title": "Project Manager",
+        "company": "Samsung",
+        "location": "Noida, Uttar Pradesh",
+        "type": "Full-Time",
+        "salary": "₹10,00,000 - ₹13,00,000",
+        "employmentType": "Permanent",
+        "cgiRating": 4.3,
+        "imgurl": "/src/assets/img8.png",
+        "description": "Lead cross-functional teams to deliver high-impact projects on time and within budget. Plan, execute, and monitor progress using Agile methodologies and tools like Jira, Asana, or MS Project. Ensure clear communication across departments, manage stakeholder expectations, mitigate risks, and provide weekly status updates and documentation.",
+        "Days": "21 hours ago"
+      },
+      {
+        "id": "5",
+        "title": "Backend Engineer",
+        "company": "Google",
+        "location": "Gurgaon, Haryana",
+        "type": "Full-Time",
+        "salary": "₹11,00,000 - ₹15,00,000",
+        "employmentType": "Permanent",
+        "cgiRating": 4.6,
+        "imgurl": "/src/assets/img2.jpg",
+        "description": "Design and develop backend microservices using Node.js, Python, and PostgreSQL on scalable cloud infrastructure (GCP, AWS). Implement secure APIs, handle complex data structures, and build real-time features with WebSockets. Contribute to deployment automation, monitoring, and system reliability engineering (SRE) best practices.",
+        "Days": "Just now"
+      },
+      {
+        "id": "6",
+        "title": "Marketing Specialist",
+        "company": "Amazon",
+        "location": "Mumbai, Maharashtra",
+        "type": "Part-Time",
+        "salary": "₹1,400/hr",
+        "employmentType": "Temporary",
+        "cgiRating": 4.1,
+        "imgurl": "/src/assets/img3.jpg",
+        "description": "Execute digital and content marketing strategies across channels like email, search, and social media. Conduct market research, analyze consumer behavior, and run A/B tests to optimize campaigns. Experience with tools such as HubSpot, Google Analytics, Mailchimp, and Canva is preferred. Work closely with creative and sales teams to ensure brand consistency.",
+        "Days": "2day ago"
+      },
+      {
+        "id": "7",
+        "title": "QA Tester",
+        "company": "Oracle",
+        "location": "Chennai, Tamil Nadu",
+        "type": "Contract",
+        "salary": "₹2,000/hr",
+        "employmentType": "Temporary",
+        "cgiRating": 4,
+        "imgurl": "/src/assets/img5.jpg",
+        "description": "Design and execute comprehensive test cases to ensure software quality. Perform manual and automated testing using tools like Selenium, JUnit, and Postman. Track and report bugs using JIRA, and collaborate with developers for quick resolution. Familiarity with CI tools (Jenkins, GitLab CI) and basic scripting (Python, Bash) is beneficial.",
+        "Days": "Few hours ago"
+      },
+      {
+        "id": "8",
+        "title": "DevOps Engineer",
+        "company": "MicroSoft",
+        "location": "Bangalore, Karnataka",
+        "type": "Full-Time",
+        "salary": "₹13,00,000 - ₹18,00,000",
+        "employmentType": "Permanent",
+        "cgiRating": 4.8,
+        "imgurl": "/src/assets/img6.jpeg",
+        "description": "Automate and streamline build, test, and deployment pipelines using CI/CD tools like Jenkins, GitHub Actions, and Azure DevOps. Manage infrastructure as code using Terraform or Ansible. Maintain cloud environments (Azure/AWS), implement monitoring solutions (Prometheus, Grafana), and ensure high availability and security compliance.",
+        "Days": "Just now"
+      },
+      {
+        "id": "9",
+        "title": "Customer Support ",
+        "company": "Deloitte",
+        "location": "Kochi, Kerala",
+        "type": "Full-Time",
+        "salary": "₹3,50,000 - ₹4,50,000",
+        "employmentType": "Permanent",
+        "cgiRating": 4.4,
+        "imgurl": "/src/assets/pic2.jpeg",
+        "description": "Provide front-line technical and product support via email, chat, and phone. Resolve customer issues efficiently while ensuring a positive customer experience. Document frequent issues, assist with onboarding, and escalate complex cases. Experience in ticketing systems like Zendesk or Freshdesk and a customer-first mindset are essential.",
+        "Days": "11 hours ago"
+      },
+      {
+        "id": "0be4",
+        "title": "Frontend Developer",
+        "companyname": "TechNova",
+        "companylogo": "https://selfhelp.technovaindia.com/Technova_India_CA3.0/Common/Images/ClientLogo.gif",
+        "description": "design kihuhnjl;l,kob gvhb jm v",
+        "dateOfPost": "2025-05-05",
+        "experience": "1year",
+        "location": "Hyderabad",
+        "salary": "30000",
+        "rating": 2.5,
+        "skills": [
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "JavaScript",
+          "Python"
+        ],
+        "IndustryType": "IT",
+        "Department": "Computer Science of Engineering",
+        "EmploymentType": "Full-Time",
+        "RoleCategory": "Software developer",
+        "Aboutcompany": "qwerty"
+      },
+      {
+        "id": "f08d",
+        "title": "Frontend Developer",
+        "companyname": "TechNova",
+        "companylogo": "https://selfhelp.technovaindia.com/Technova_India_CA3.0/Common/Images/ClientLogo.gif",
+        "description": "wertyu",
+        "dateOfPost": "2025-05-05",
+        "experience": "1year",
+        "location": "Hyderabad",
+        "salary": "30000",
+        "rating": 2.5,
+        "skills": [
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "JavaScript",
+          "Python"
+        ],
+        "IndustryType": "IT",
+        "Department": "Computer Science of Engineering",
+        "EmploymentType": "Full-Time",
+        "RoleCategory": "Software developer",
+        "Aboutcompany": "wertyu"
+      }
+    ],
+    "employers": [
+      
+    ]
+  }
